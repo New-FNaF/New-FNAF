@@ -721,96 +721,374 @@ Help Wanted 2 (2023): The sequel to Help Wanted, it also takes place in virtual 
 
 # Pages
 
-| Main | Mods & Community | Extras & Media | Tools & Resources | Legacy & Support |
-| :--- | :--- | :--- | :--- | :--- |
-| [Home](https://new-fnaf.github.io/New-FNAF/) | [DLCs / Alpha Build](https://example.com/alpha) | [DLCs / Skins](https://example.com/skins) | [DLCs / Tools](https://example.com/tools) | [DLCs / Legacy 3](https://example.com/legacy-3) |
-| [DLCs Info](https://new-fnaf.github.io/New-FNAF/DLCs-Info) | [DLCs / Beta Build](https://example.com/beta) | [DLCs / Soundtracks](https://example.com/soundtracks) | [DLCs / SDK](https://example.com/sdk) | [DLCs / Legacy Archive](https://example.com/legacy-archive) |
-| [DLCs Packages](https://new-fnaf.github.io/New-FNAF/DLCs-Packages) | [DLCs / Patch Notes](https://example.com/patch-notes) | [DLCs / Wallpapers](https://example.com/wallpapers) | [DLCs / Docs](https://example.com/docs) | [DLCs / Mirrors](https://example.com/mirrors) |
-| [DLCs Depots](https://new-fnaf.github.io/New-FNAF/DLCs-Depots) | [DLCs / Roadmap](https://example.com/roadmap) | [DLCs / Concept Art](https://example.com/concept-art) | [DLCs / Changelog](https://example.com/changelog) | [DLCs / Status](https://example.com/status) |
-| [DLCs Specials](https://new-fnaf.github.io/New-FNAF/DLCs-Specials) | [DLCs / Fan Wiki](https://example.com/fan-wiki) | [DLCs / Lore Archive](https://example.com/lore) | [DLCs / Benchmarks](https://example.com/benchmarks) | [DLCs / FAQ](https://example.com/faq) |
-| [DLCs / Mods](https://new-fnaf.github.io/New-FNAF/Mods) | [DLCs / Fan Forums](https://example.com/fan-forums) | [DLCs / Timelines](https://example.com/timelines) | [DLCs / Save Files](https://example.com/save-files) | [DLCs / Support](https://example.com/support) |
-| [DLCs / Pro](https://new-fnaf.github.io/New-FNAF/Pro) | [DLCs / Fan Art](https://example.com/fan-art) | [DLCs / Maps](https://example.com/maps) | [DLCs / Trailers](https://example.com/trailers) | [DLCs / Bug Reports](https://example.com/bug-reports) |
-| [DLCs / API](https://new-fnaf.github.io/New-FNAF/API) | [DLCs / Fan Videos](https://example.com/fan-videos) | [DLCs / Guides](https://example.com/guides) | [DLCs / Screenshots](https://example.com/screenshots) | [DLCs / Credits](https://example.com/credits) |
-| [DLCs / Fan Games](https://the-fnaf-fan-game.fandom.com/wiki/List_of_Fan_Games) | [DLCs / Fan YouTube](https://example.com/fan-youtube) | [DLCs / Speedruns](https://example.com/speedruns) | [DLCs / Guides 2](https://example.com/guides-2) | [DLCs / Terms](https://example.com/terms) |
-| [DLCs / Fan Games Creator](https://gamejolt.com/get/build?game=691867&build=1543724) | [DLCs / Fan TikTok](https://example.com/fan-tiktok) | [DLCs / Leaderboards](https://example.com/leaderboards) | [DLCs / Modding Guide](https://example.com/modding-guide) | [DLCs / Privacy](https://example.com/privacy) |
-| [DLCs / Fan Discord](https://discord.com/invite/fnafreddys) | [DLCs / Fan Reddit](https://example.com/fan-reddit) | [DLCs / Achievements](https://example.com/achievements) | [DLCs / Shaders](https://example.com/shaders) | [DLCs / Contact](https://example.com/contact) |
-| [DLCs / Fan Instagram](https://www.instagram.com/scottcawthon87/?hl=en) | [DLCs / Fan Steam](https://example.com/fan-steam) | [DLCs / Cheats & Secrets](https://example.com/secrets) | [DLCs / Textures](https://example.com/textures) | [DLCs / Contributors](https://example.com/contributors) |
-| [DLCs / Fan X](https://x.com/fnaf_scottgames?lang=en) | [DLCs / Community Hub](https://example.com/community-hub) | [DLCs / Audio Packs](https://example.com/audio-packs) | [DLCs / Models](https://example.com/models) | [DLCs / Changelog 2](https://example.com/changelog-2) |
-| [DLCs / Fan Facebook](https://www.facebook.com/groups/297465133923413/) | [DLCs / Fan Projects](https://example.com/fan-projects) | [DLCs / Voice Lines](https://example.com/voice-lines) | [DLCs / Rigs](https://example.com/rigs) | [DLCs / Archive 2](https://example.com/archive-2) |
-| [DLCs / Fan Retexture P](https://www.patreon.com/posts/fnaf-1-retexture-134574725) | [DLCs / Fan Music](https://example.com/fan-music) | [DLCs / Minigames](https://example.com/minigames) | [DLCs / Scripts](https://example.com/scripts) | [DLCs / Mirrors 2](https://example.com/mirrors-2) |
-| [DLCs / Fan CAK P](https://www.patreon.com/posts/fnaf-1-crew-as-92774898) | [DLCs / Fan Animations](https://example.com/fan-animations) | [DLCs / Easter Eggs](https://example.com/easter-eggs) | [DLCs / Plugins](https://example.com/plugins) | [DLCs / Legacy 4](https://example.com/legacy-4) |
-| [DLCs / Fan FNAF P](https://www.patreon.com/posts/five-nights-at-116641538) | [DLCs / Fan Renders](https://example.com/fan-renders) | [DLCs / Endings](https://example.com/endings) | [DLCs / Utilities](https://example.com/utilities) | [DLCs / Press Kit](https://example.com/press-kit) |
-| [DLCs / FNAF Legacy](https://new-fnaf.github.io/New-FNAF/Legacy.html) | [DLCs / Showcase](https://example.com/showcase) | [DLCs / Lore Notes](https://example.com/lore-notes) | [DLCs / Configs](https://example.com/configs) | [DLCs / Assets](https://example.com/assets) |
-| [DLCs / FNAF Legacy 2](https://new-fnaf.github.io/New-FNAF/Legacy-2.html) | [DLCs / Events](https://example.com/events) | [DLCs / Characters](https://example.com/characters) | [DLCs / Patches](https://example.com/patches) | [DLCs / Sources](https://example.com/sources) |
-| [DLCs / New FNAF App](https://new-fnaf.github.io/New-FNAF/App) | [DLCs / Contests](https://example.com/contests) | [DLCs / Locations](https://example.com/locations) | [DLCs / Backups](https://example.com/backups) | [DLCs / Licenses](https://example.com/licenses) |
-| [DLCs / New FNAF Stats](https://new-fnaf.github.io/New-FNAF/Stats) | [DLCs / Polls](https://example.com/polls) | [DLCs / Theories](https://example.com/theories) | [DLCs / Templates](https://example.com/templates) | [DLCs / Security](https://example.com/security) |
-| [DLCs / Buy FNAF](https://new-fnaf.github.io/New-FNAF/Buy-Fnaf) | [DLCs / News](https://example.com/news) | [DLCs / Trivia](https://example.com/trivia) | [DLCs / Presets](https://example.com/presets) | [DLCs / Report Issue](https://example.com/report-issue) |
-| [DLCs / Animatronics](https://new-fnaf.github.io/New-FNAF/animatronics/all) | [DLCs / Interviews](https://example.com/interviews) | [DLCs / Mechanics](https://example.com/mechanics) | [DLCs / Themes](https://example.com/themes) | [DLCs / Feature Request](https://example.com/feature-request) |
-| [Info](https://new-fnaf.github.io/New-FNAF/info) | [DLCs / Devlog](https://example.com/devlog) | [DLCs / AI Levels](https://example.com/ai-levels) | [DLCs / Fonts](https://example.com/fonts) | [DLCs / Sitemap](https://example.com/sitemap) |
-| [Page Deployments](https://github.com/larsthecat/New-FNAF/deployments) | [DLCs / Sneak Peeks](https://example.com/sneak-peeks) | [DLCs / Custom Night](https://example.com/custom-night) | [DLCs / Icons](https://example.com/icons) | [DLCs / RSS](https://example.com/rss) |
-| [Launcher](https://new-fnaf.github.io/New-FNAF-Launcher) | [DLCs / Announcements](https://example.com/announcements) | [DLCs / Challenges](https://example.com/challenges) | [DLCs / Logos](https://example.com/logos) | [DLCs / Status Page](https://example.com/status-page) |
-# More Pages
-<table>
-<tr>
-<td valign="top">
-
-| | | | |
-| :--- | :--- | :--- | :--- |
-| [DLCs / Alpha Build](https://example.com/alpha) | [DLCs / Beta Build](https://example.com/beta) | [DLCs / Patch Notes](https://example.com/patch-notes) | [DLCs / Roadmap](https://example.com/roadmap) |
-| [DLCs / Skins](https://example.com/skins) | [DLCs / Soundtracks](https://example.com/soundtracks) | [DLCs / Wallpapers](https://example.com/wallpapers) | [DLCs / Concept Art](https://example.com/concept-art) |
-| [DLCs / Lore Archive](https://example.com/lore) | [DLCs / Timelines](https://example.com/timelines) | [DLCs / Maps](https://example.com/maps) | [DLCs / Guides](https://example.com/guides) |
-| [DLCs / Speedruns](https://example.com/speedruns) | [DLCs / Leaderboards](https://example.com/leaderboards) | [DLCs / Achievements](https://example.com/achievements) | [DLCs / Cheats & Secrets](https://example.com/secrets) |
-| [DLCs / Tools](https://example.com/tools) | [DLCs / SDK](https://example.com/sdk) | [DLCs / Docs](https://example.com/docs) | [DLCs / Changelog](https://example.com/changelog) |
-| [DLCs / Fan Wiki](https://example.com/fan-wiki) | [DLCs / Fan Forums](https://example.com/fan-forums) | [DLCs / Fan Art](https://example.com/fan-art) | [DLCs / Fan Videos](https://example.com/fan-videos) |
-| [DLCs / Fan YouTube](https://example.com/fan-youtube) | [DLCs / Fan TikTok](https://example.com/fan-tiktok) | [DLCs / Fan Reddit](https://example.com/fan-reddit) | [DLCs / Fan Steam](https://example.com/fan-steam) |
-| [DLCs / Legacy 3](https://example.com/legacy-3) | [DLCs / Legacy Archive](https://example.com/legacy-archive) | [DLCs / Mirrors](https://example.com/mirrors) | [DLCs / Status](https://example.com/status) |
-| [DLCs / Trailers](https://example.com/trailers) | [DLCs / Screenshots](https://example.com/screenshots) | [DLCs / Benchmarks](https://example.com/benchmarks) | [DLCs / Save Files](https://example.com/save-files) |
-| [DLCs / FAQ](https://example.com/faq) | [DLCs / Support](https://example.com/support) | [DLCs / Bug Reports](https://example.com/bug-reports) | [DLCs / Credits](https://example.com/credits) |
-| [DLCs / Speedruns](https://example.com/speedruns) | [DLCs / Leaderboards](https://example.com/leaderboards) | [DLCs / Achievements](https://example.com/achievements) | [DLCs / Cheats & Secrets](https://example.com/secrets) |
-| [DLCs / Tools](https://example.com/tools) | [DLCs / SDK](https://example.com/sdk) | [DLCs / Docs](https://example.com/docs) | [DLCs / Changelog](https://example.com/changelog) |
-| [DLCs / Fan Wiki](https://example.com/fan-wiki) | [DLCs / Fan Forums](https://example.com/fan-forums) | [DLCs / Fan Art](https://example.com/fan-art) | [DLCs / Fan Videos](https://example.com/fan-videos) |
-| [DLCs / Fan YouTube](https://example.com/fan-youtube) | [DLCs / Fan TikTok](https://example.com/fan-tiktok) | [DLCs / Fan Reddit](https://example.com/fan-reddit) | [DLCs / Fan Steam](https://example.com/fan-steam) |
-| [DLCs / Legacy 3](https://example.com/legacy-3) | [DLCs / Legacy Archive](https://example.com/legacy-archive) | [DLCs / Mirrors](https://example.com/mirrors) | [DLCs / Status](https://example.com/status) |
-| [DLCs / Trailers](https://example.com/trailers) | [DLCs / Screenshots](https://example.com/screenshots) | [DLCs / Benchmarks](https://example.com/benchmarks) | [DLCs / Save Files](https://example.com/save-files) |
-| [DLCs / FAQ](https://example.com/faq) | [DLCs / Support](https://example.com/support) | [DLCs / Bug Reports](https://example.com/bug-reports) | [DLCs / Credits](https://example.com/credits) |
-| [DLCs / Speedruns](https://example.com/speedruns) | [DLCs / Leaderboards](https://example.com/leaderboards) | [DLCs / Achievements](https://example.com/achievements) | [DLCs / Cheats & Secrets](https://example.com/secrets) |
-| [DLCs / Tools](https://example.com/tools) | [DLCs / SDK](https://example.com/sdk) | [DLCs / Docs](https://example.com/docs) | [DLCs / Changelog](https://example.com/changelog) |
-| [DLCs / Fan Wiki](https://example.com/fan-wiki) | [DLCs / Fan Forums](https://example.com/fan-forums) | [DLCs / Fan Art](https://example.com/fan-art) | [DLCs / Fan Videos](https://example.com/fan-videos) |
-| [DLCs / Fan YouTube](https://example.com/fan-youtube) | [DLCs / Fan TikTok](https://example.com/fan-tiktok) | [DLCs / Fan Reddit](https://example.com/fan-reddit) | [DLCs / Fan Steam](https://example.com/fan-steam) |
-| [DLCs / Legacy 3](https://example.com/legacy-3) | [DLCs / Legacy Archive](https://example.com/legacy-archive) | [DLCs / Mirrors](https://example.com/mirrors) | [DLCs / Status](https://example.com/status) |
-| [DLCs / Trailers](https://example.com/trailers) | [DLCs / Screenshots](https://example.com/screenshots) | [DLCs / Benchmarks](https://example.com/benchmarks) | [DLCs / Save Files](https://example.com/save-files) |
-| [DLCs / FAQ](https://example.com/faq) | [DLCs / Support](https://example.com/support) | [DLCs / Bug Reports](https://example.com/bug-reports) | [DLCs / Credits](https://example.com/credits) |
-
-</td>
-<td valign="top" width="280" align="center">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Five_Nights_at_Freddy%27s.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" width="260" alt="FNAF Security Feed" />
-
-### **SECURITY FEED**
-**Location:** Show Stage (`CAM 1A`)<br>
-**Time:** 12:01 AM<br>
-**Power Left:** 98%<br>
-**Status:** `● ONLINE`<br>
-**Alert:** `ACTIVITY DETECTED`
-
-> *"Welcome to your new summer job at Freddy Fazbear's Pizza..."*
-
-</td>
-</tr>
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">Main</th>
+      <th align="left">Mods &amp; Community</th>
+      <th align="left">Extras &amp; Media</th>
+      <th align="left">Tools &amp; Resources</th>
+      <th align="left">Legacy &amp; Support</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/">Home</a></td>
+      <td><a href="https://example.com/alpha">DLCs / Alpha Build</a></td>
+      <td><a href="https://example.com/skins">DLCs / Skins</a></td>
+      <td><a href="https://example.com/tools">DLCs / Tools</a></td>
+      <td><a href="https://example.com/legacy-3">DLCs / Legacy 3</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/DLCs-Info">DLCs Info</a></td>
+      <td><a href="https://example.com/beta">DLCs / Beta Build</a></td>
+      <td><a href="https://example.com/soundtracks">DLCs / Soundtracks</a></td>
+      <td><a href="https://example.com/sdk">DLCs / SDK</a></td>
+      <td><a href="https://example.com/legacy-archive">DLCs / Legacy Archive</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/DLCs-Packages">DLCs Packages</a></td>
+      <td><a href="https://example.com/patch-notes">DLCs / Patch Notes</a></td>
+      <td><a href="https://example.com/wallpapers">DLCs / Wallpapers</a></td>
+      <td><a href="https://example.com/docs">DLCs / Docs</a></td>
+      <td><a href="https://example.com/mirrors">DLCs / Mirrors</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/DLCs-Depots">DLCs Depots</a></td>
+      <td><a href="https://example.com/roadmap">DLCs / Roadmap</a></td>
+      <td><a href="https://example.com/concept-art">DLCs / Concept Art</a></td>
+      <td><a href="https://example.com/changelog">DLCs / Changelog</a></td>
+      <td><a href="https://example.com/status">DLCs / Status</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/DLCs-Specials">DLCs Specials</a></td>
+      <td><a href="https://example.com/fan-wiki">DLCs / Fan Wiki</a></td>
+      <td><a href="https://example.com/lore">DLCs / Lore Archive</a></td>
+      <td><a href="https://example.com/benchmarks">DLCs / Benchmarks</a></td>
+      <td><a href="https://example.com/faq">DLCs / FAQ</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/Mods">DLCs / Mods</a></td>
+      <td><a href="https://example.com/fan-forums">DLCs / Fan Forums</a></td>
+      <td><a href="https://example.com/timelines">DLCs / Timelines</a></td>
+      <td><a href="https://example.com/save-files">DLCs / Save Files</a></td>
+      <td><a href="https://example.com/support">DLCs / Support</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/Pro">DLCs / Pro</a></td>
+      <td><a href="https://example.com/fan-art">DLCs / Fan Art</a></td>
+      <td><a href="https://example.com/maps">DLCs / Maps</a></td>
+      <td><a href="https://example.com/trailers">DLCs / Trailers</a></td>
+      <td><a href="https://example.com/bug-reports">DLCs / Bug Reports</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/API">DLCs / API</a></td>
+      <td><a href="https://example.com/fan-videos">DLCs / Fan Videos</a></td>
+      <td><a href="https://example.com/guides">DLCs / Guides</a></td>
+      <td><a href="https://example.com/screenshots">DLCs / Screenshots</a></td>
+      <td><a href="https://example.com/credits">DLCs / Credits</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://the-fnaf-fan-game.fandom.com/wiki/List_of_Fan_Games">DLCs / Fan Games</a></td>
+      <td><a href="https://example.com/fan-youtube">DLCs / Fan YouTube</a></td>
+      <td><a href="https://example.com/speedruns">DLCs / Speedruns</a></td>
+      <td><a href="https://example.com/guides-2">DLCs / Guides 2</a></td>
+      <td><a href="https://example.com/terms">DLCs / Terms</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://gamejolt.com/get/build?game=691867&amp;build=1543724">DLCs / Fan Games Creator</a></td>
+      <td><a href="https://example.com/fan-tiktok">DLCs / Fan TikTok</a></td>
+      <td><a href="https://example.com/leaderboards">DLCs / Leaderboards</a></td>
+      <td><a href="https://example.com/modding-guide">DLCs / Modding Guide</a></td>
+      <td><a href="https://example.com/privacy">DLCs / Privacy</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://discord.com/invite/fnafreddys">DLCs / Fan Discord</a></td>
+      <td><a href="https://example.com/fan-reddit">DLCs / Fan Reddit</a></td>
+      <td><a href="https://example.com/achievements">DLCs / Achievements</a></td>
+      <td><a href="https://example.com/shaders">DLCs / Shaders</a></td>
+      <td><a href="https://example.com/contact">DLCs / Contact</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.instagram.com/scottcawthon87/?hl=en">DLCs / Fan Instagram</a></td>
+      <td><a href="https://example.com/fan-steam">DLCs / Fan Steam</a></td>
+      <td><a href="https://example.com/secrets">DLCs / Cheats &amp; Secrets</a></td>
+      <td><a href="https://example.com/textures">DLCs / Textures</a></td>
+      <td><a href="https://example.com/contributors">DLCs / Contributors</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://x.com/fnaf_scottgames?lang=en">DLCs / Fan X</a></td>
+      <td><a href="https://example.com/community-hub">DLCs / Community Hub</a></td>
+      <td><a href="https://example.com/audio-packs">DLCs / Audio Packs</a></td>
+      <td><a href="https://example.com/models">DLCs / Models</a></td>
+      <td><a href="https://example.com/changelog-2">DLCs / Changelog 2</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.facebook.com/groups/297465133923413/">DLCs / Fan Facebook</a></td>
+      <td><a href="https://example.com/fan-projects">DLCs / Fan Projects</a></td>
+      <td><a href="https://example.com/voice-lines">DLCs / Voice Lines</a></td>
+      <td><a href="https://example.com/rigs">DLCs / Rigs</a></td>
+      <td><a href="https://example.com/archive-2">DLCs / Archive 2</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.patreon.com/posts/fnaf-1-retexture-134574725">DLCs / Fan Retexture P</a></td>
+      <td><a href="https://example.com/fan-music">DLCs / Fan Music</a></td>
+      <td><a href="https://example.com/minigames">DLCs / Minigames</a></td>
+      <td><a href="https://example.com/scripts">DLCs / Scripts</a></td>
+      <td><a href="https://example.com/mirrors-2">DLCs / Mirrors 2</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.patreon.com/posts/fnaf-1-crew-as-92774898">DLCs / Fan CAK P</a></td>
+      <td><a href="https://example.com/fan-animations">DLCs / Fan Animations</a></td>
+      <td><a href="https://example.com/easter-eggs">DLCs / Easter Eggs</a></td>
+      <td><a href="https://example.com/plugins">DLCs / Plugins</a></td>
+      <td><a href="https://example.com/legacy-4">DLCs / Legacy 4</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.patreon.com/posts/five-nights-at-116641538">DLCs / Fan FNAF P</a></td>
+      <td><a href="https://example.com/fan-renders">DLCs / Fan Renders</a></td>
+      <td><a href="https://example.com/endings">DLCs / Endings</a></td>
+      <td><a href="https://example.com/utilities">DLCs / Utilities</a></td>
+      <td><a href="https://example.com/press-kit">DLCs / Press Kit</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/Legacy.html">DLCs / FNAF Legacy</a></td>
+      <td><a href="https://example.com/showcase">DLCs / Showcase</a></td>
+      <td><a href="https://example.com/lore-notes">DLCs / Lore Notes</a></td>
+      <td><a href="https://example.com/configs">DLCs / Configs</a></td>
+      <td><a href="https://example.com/assets">DLCs / Assets</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/Legacy-2.html">DLCs / FNAF Legacy 2</a></td>
+      <td><a href="https://example.com/events">DLCs / Events</a></td>
+      <td><a href="https://example.com/characters">DLCs / Characters</a></td>
+      <td><a href="https://example.com/patches">DLCs / Patches</a></td>
+      <td><a href="https://example.com/sources">DLCs / Sources</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/App">DLCs / New FNAF App</a></td>
+      <td><a href="https://example.com/contests">DLCs / Contests</a></td>
+      <td><a href="https://example.com/locations">DLCs / Locations</a></td>
+      <td><a href="https://example.com/backups">DLCs / Backups</a></td>
+      <td><a href="https://example.com/licenses">DLCs / Licenses</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/Stats">DLCs / New FNAF Stats</a></td>
+      <td><a href="https://example.com/polls">DLCs / Polls</a></td>
+      <td><a href="https://example.com/theories">DLCs / Theories</a></td>
+      <td><a href="https://example.com/templates">DLCs / Templates</a></td>
+      <td><a href="https://example.com/security">DLCs / Security</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/Buy-Fnaf">DLCs / Buy FNAF</a></td>
+      <td><a href="https://example.com/news">DLCs / News</a></td>
+      <td><a href="https://example.com/trivia">DLCs / Trivia</a></td>
+      <td><a href="https://example.com/presets">DLCs / Presets</a></td>
+      <td><a href="https://example.com/report-issue">DLCs / Report Issue</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/animatronics/all">DLCs / Animatronics</a></td>
+      <td><a href="https://example.com/interviews">DLCs / Interviews</a></td>
+      <td><a href="https://example.com/mechanics">DLCs / Mechanics</a></td>
+      <td><a href="https://example.com/themes">DLCs / Themes</a></td>
+      <td><a href="https://example.com/feature-request">DLCs / Feature Request</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF/info">Info</a></td>
+      <td><a href="https://example.com/devlog">DLCs / Devlog</a></td>
+      <td><a href="https://example.com/ai-levels">DLCs / AI Levels</a></td>
+      <td><a href="https://example.com/fonts">DLCs / Fonts</a></td>
+      <td><a href="https://example.com/sitemap">DLCs / Sitemap</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/larsthecat/New-FNAF/deployments">Page Deployments</a></td>
+      <td><a href="https://example.com/sneak-peeks">DLCs / Sneak Peeks</a></td>
+      <td><a href="https://example.com/custom-night">DLCs / Custom Night</a></td>
+      <td><a href="https://example.com/icons">DLCs / Icons</a></td>
+      <td><a href="https://example.com/rss">DLCs / RSS</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://new-fnaf.github.io/New-FNAF-Launcher">Launcher</a></td>
+      <td><a href="https://example.com/announcements">DLCs / Announcements</a></td>
+      <td><a href="https://example.com/challenges">DLCs / Challenges</a></td>
+      <td><a href="https://example.com/logos">DLCs / Logos</a></td>
+      <td><a href="https://example.com/status-page">DLCs / Status Page</a></td>
+    </tr>
+  </tbody>
 </table>
+
+# More Pages
+
+<table width="100%">
+  <tr>
+    <td valign="top">
+      <table width="100%">
+        <tbody>
+          <tr>
+            <td><a href="https://example.com/alpha">DLCs / Alpha Build</a></td>
+            <td><a href="https://example.com/beta">DLCs / Beta Build</a></td>
+            <td><a href="https://example.com/patch-notes">DLCs / Patch Notes</a></td>
+            <td><a href="https://example.com/roadmap">DLCs / Roadmap</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/skins">DLCs / Skins</a></td>
+            <td><a href="https://example.com/soundtracks">DLCs / Soundtracks</a></td>
+            <td><a href="https://example.com/wallpapers">DLCs / Wallpapers</a></td>
+            <td><a href="https://example.com/concept-art">DLCs / Concept Art</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/lore">DLCs / Lore Archive</a></td>
+            <td><a href="https://example.com/timelines">DLCs / Timelines</a></td>
+            <td><a href="https://example.com/maps">DLCs / Maps</a></td>
+            <td><a href="https://example.com/guides">DLCs / Guides</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/speedruns">DLCs / Speedruns</a></td>
+            <td><a href="https://example.com/leaderboards">DLCs / Leaderboards</a></td>
+            <td><a href="https://example.com/achievements">DLCs / Achievements</a></td>
+            <td><a href="https://example.com/secrets">DLCs / Cheats &amp; Secrets</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/tools">DLCs / Tools</a></td>
+            <td><a href="https://example.com/sdk">DLCs / SDK</a></td>
+            <td><a href="https://example.com/docs">DLCs / Docs</a></td>
+            <td><a href="https://example.com/changelog">DLCs / Changelog</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/fan-wiki">DLCs / Fan Wiki</a></td>
+            <td><a href="https://example.com/fan-forums">DLCs / Fan Forums</a></td>
+            <td><a href="https://example.com/fan-art">DLCs / Fan Art</a></td>
+            <td><a href="https://example.com/fan-videos">DLCs / Fan Videos</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/fan-youtube">DLCs / Fan YouTube</a></td>
+            <td><a href="https://example.com/fan-tiktok">DLCs / Fan TikTok</a></td>
+            <td><a href="https://example.com/fan-reddit">DLCs / Fan Reddit</a></td>
+            <td><a href="https://example.com/fan-steam">DLCs / Fan Steam</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/legacy-3">DLCs / Legacy 3</a></td>
+            <td><a href="https://example.com/legacy-archive">DLCs / Legacy Archive</a></td>
+            <td><a href="https://example.com/mirrors">DLCs / Mirrors</a></td>
+            <td><a href="https://example.com/status">DLCs / Status</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/trailers">DLCs / Trailers</a></td>
+            <td><a href="https://example.com/screenshots">DLCs / Screenshots</a></td>
+            <td><a href="https://example.com/benchmarks">DLCs / Benchmarks</a></td>
+            <td><a href="https://example.com/save-files">DLCs / Save Files</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/faq">DLCs / FAQ</a></td>
+            <td><a href="https://example.com/support">DLCs / Support</a></td>
+            <td><a href="https://example.com/bug-reports">DLCs / Bug Reports</a></td>
+            <td><a href="https://example.com/credits">DLCs / Credits</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/speedruns">DLCs / Speedruns</a></td>
+            <td><a href="https://example.com/leaderboards">DLCs / Leaderboards</a></td>
+            <td><a href="https://example.com/achievements">DLCs / Achievements</a></td>
+            <td><a href="https://example.com/secrets">DLCs / Cheats &amp; Secrets</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/tools">DLCs / Tools</a></td>
+            <td><a href="https://example.com/sdk">DLCs / SDK</a></td>
+            <td><a href="https://example.com/docs">DLCs / Docs</a></td>
+            <td><a href="https://example.com/changelog">DLCs / Changelog</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/fan-wiki">DLCs / Fan Wiki</a></td>
+            <td><a href="https://example.com/fan-forums">DLCs / Fan Forums</a></td>
+            <td><a href="https://example.com/fan-art">DLCs / Fan Art</a></td>
+            <td><a href="https://example.com/fan-videos">DLCs / Fan Videos</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/fan-youtube">DLCs / Fan YouTube</a></td>
+            <td><a href="https://example.com/fan-tiktok">DLCs / Fan TikTok</a></td>
+            <td><a href="https://example.com/fan-reddit">DLCs / Fan Reddit</a></td>
+            <td><a href="https://example.com/fan-steam">DLCs / Fan Steam</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/legacy-3">DLCs / Legacy 3</a></td>
+            <td><a href="https://example.com/legacy-archive">DLCs / Legacy Archive</a></td>
+            <td><a href="https://example.com/mirrors">DLCs / Mirrors</a></td>
+            <td><a href="https://example.com/status">DLCs / Status</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/trailers">DLCs / Trailers</a></td>
+            <td><a href="https://example.com/screenshots">DLCs / Screenshots</a></td>
+            <td><a href="https://example.com/benchmarks">DLCs / Benchmarks</a></td>
+            <td><a href="https://example.com/save-files">DLCs / Save Files</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/faq">DLCs / FAQ</a></td>
+            <td><a href="https://example.com/support">DLCs / Support</a></td>
+            <td><a href="https://example.com/bug-reports">DLCs / Bug Reports</a></td>
+            <td><a href="https://example.com/credits">DLCs / Credits</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/speedruns">DLCs / Speedruns</a></td>
+            <td><a href="https://example.com/leaderboards">DLCs / Leaderboards</a></td>
+            <td><a href="https://example.com/achievements">DLCs / Achievements</a></td>
+            <td><a href="https://example.com/secrets">DLCs / Cheats &amp; Secrets</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/tools">DLCs / Tools</a></td>
+            <td><a href="https://example.com/sdk">DLCs / SDK</a></td>
+            <td><a href="https://example.com/docs">DLCs / Docs</a></td>
+            <td><a href="https://example.com/changelog">DLCs / Changelog</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/fan-wiki">DLCs / Fan Wiki</a></td>
+            <td><a href="https://example.com/fan-forums">DLCs / Fan Forums</a></td>
+            <td><a href="https://example.com/fan-art">DLCs / Fan Art</a></td>
+            <td><a href="https://example.com/fan-videos">DLCs / Fan Videos</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/fan-youtube">DLCs / Fan YouTube</a></td>
+            <td><a href="https://example.com/fan-tiktok">DLCs / Fan TikTok</a></td>
+            <td><a href="https://example.com/fan-reddit">DLCs / Fan Reddit</a></td>
+            <td><a href="https://example.com/fan-steam">DLCs / Fan Steam</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/legacy-3">DLCs / Legacy 3</a></td>
+            <td><a href="https://example.com/legacy-archive">DLCs / Legacy Archive</a></td>
+            <td><a href="https://example.com/mirrors">DLCs / Mirrors</a></td>
+            <td><a href="https://example.com/status">DLCs / Status</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/trailers">DLCs / Trailers</a></td>
+            <td><a href="https://example.com/screenshots">DLCs / Screenshots</a></td>
+            <td><a href="https://example.com/benchmarks">DLCs / Benchmarks</a></td>
+            <td><a href="https://example.com/save-files">DLCs / Save Files</a></td>
+          </tr>
+          <tr>
+            <td><a href="https://example.com/faq">DLCs / FAQ</a></td>
+            <td><a href="https://example.com/support">DLCs / Support</a></td>
+            <td><a href="https://example.com/bug-reports">DLCs / Bug Reports</a></td>
+            <td><a href="https://example.com/credits">DLCs / Credits</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </td>
+    <td valign="top" width="280" align="center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Five_Nights_at_Freddy%27s.svg?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" width="260" alt="FNAF Security Feed" />
+      <h3>SECURITY FEED</h3>
+      <p>
+        <strong>Location:</strong> Show Stage (<code>CAM 1A</code>)<br />
+        <strong>Time:</strong> 12:01 AM<br />
+        <strong>Power Left:</strong> 98%<br />
+        <strong>Status:</strong> <code>● ONLINE</code><br />
+        <strong>Alert:</strong> <code>ACTIVITY DETECTED</code>
+      </p>
+      <blockquote>
+        <em>"Welcome to your new summer job at Freddy Fazbear's Pizza..."</em>
+      </blockquote>
+    </td>
+  </tr>
+</table>
+
 1/♾️
 
 ---
 *New FNaF | 2027.1*
-
-
-
-
-
-
-
-
-
-
-
-
