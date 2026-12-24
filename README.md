@@ -5,14 +5,14 @@
 <hr>
 
 # Games:
-Click [here](https://larsthecat.github.io/New-FNAF/1/) for FNAF 1!<br>
-Click [here](https://larsthecat.github.io/New-FNAF/2/) for FNAF 2!<br>
-Click [here](https://larsthecat.github.io/New-FNAF/3/) for FNAF 3!<br>
-Click [here](https://larsthecat.github.io/New-FNAF/4/) for FNAF 4!<br>
-Click [here](https://larsthecat.github.io/New-FNAF/w/) for FNAF World!<br>
-Click [here](https://larsthecat.github.io/New-FNAF/sl/) for FNAF Sister Location!<br>
-Click [here](https://larsthecat.github.io/New-FNAF/ps/) for FNAF Pizzeria Simulator!<br>
-Click [here](https://larsthecat.github.io/New-FNAF/ucn/) for FNAF UCN!
+Click [here](https://new-fnaf.github.io/New-FNAF/1/) for FNAF 1!<br>
+Click [here](https://new-fnaf.github.io/New-FNAF/2/) for FNAF 2!<br>
+Click [here](https://new-fnaf.github.io/New-FNAF/3/) for FNAF 3!<br>
+Click [here](https://new-fnaf.github.io/New-FNAF/4/) for FNAF 4!<br>
+Click [here](https://new-fnaf.github.io/New-FNAF/w/) for FNAF World!<br>
+Click [here](https://new-fnaf.github.io/New-FNAF/sl/) for FNAF Sister Location!<br>
+Click [here](https://new-fnaf.github.io/New-FNAF/ps/) for FNAF Pizzeria Simulator!<br>
+Click [here](https://new-fnaf.github.io/New-FNAF/ucn/) for FNAF UCN!
 
 
  <hr>
@@ -65,14 +65,14 @@ Five Nights at Freddy's: Security Breach (2021): A major expansion to the series
 Help Wanted 2 (2023): The sequel to Help Wanted, it also takes place in virtual reality and presents a new set of terrifying challenges for the player. 
 
 # Pages
-[Home](https://larsthecat.github.io/New-FNAF/)<br>
-[DLCs Info](https://larsthecat.github.io/New-FNAF/DLCs-Info)<br>
-[DLCs Packages](https://larsthecat.github.io/New-FNAF/DLCs-Packages)<br>
-[DLCs Depots](https://larsthecat.github.io/New-FNAF/DLCs-Depots)<br>
-[DLCs Specials](https://larsthecat.github.io/New-FNAF/DLCs-Specials)<br>
-[DLCs / Mods](https://larsthecat.github.io/New-FNAF/Mods)<br>
-[DLCs / Pro](https://larsthecat.github.io/New-FNAF/Pro)<br>
-[DLCs / API](https://larsthecat.github.io/New-FNAF/API)<br>
+[Home](https://new-fnaf.github.io/New-FNAF/)<br>
+[DLCs Info](https://new-fnaf.github.io/New-FNAF/DLCs-Info)<br>
+[DLCs Packages](https://new-fnaf.github.io/New-FNAF/DLCs-Packages)<br>
+[DLCs Depots](https://new-fnaf.github.io/New-FNAF/DLCs-Depots)<br>
+[DLCs Specials](https://new-fnaf.github.io/New-FNAF/DLCs-Specials)<br>
+[DLCs / Mods](https://new-fnaf.github.io/New-FNAF/Mods)<br>
+[DLCs / Pro](https://new-fnaf.github.io/New-FNAF/Pro)<br>
+[DLCs / API](https://new-fnaf.github.io/New-FNAF/API)<br>
 [DLCs / Fan Games](https://the-fnaf-fan-game.fandom.com/wiki/List_of_Fan_Games)<br>
 [DLCs / Fan Games Creator](https://gamejolt.com/get/build?game=691867&build=1543724)<br>
 [DLCs / Fan Discord](https://discord.com/invite/fnafreddys)<br>
@@ -82,13 +82,13 @@ Help Wanted 2 (2023): The sequel to Help Wanted, it also takes place in virtual 
 [DLCs / Fan Retexture P](https://www.patreon.com/posts/fnaf-1-retexture-134574725)<br>
 [DLCs / Fan CAK P](https://www.patreon.com/posts/fnaf-1-crew-as-92774898)<br>
 [DLCs / Fan FNAF P](https://www.patreon.com/posts/five-nights-at-116641538)<br>
-[DLCs / FNAF Legacy](https://larsthecat.github.io/New-FNAF/Legacy.html)<br>
-[DLCs / FNAF Legacy 2](https://larsthecat.github.io/New-FNAF/Legacy-2.html)<br>
-[DLCs / New FNAF App](https://larsthecat.github.io/New-FNAF/App)<br>
-[DLCs / New FNAF Stats](https://larsthecat.github.io/New-FNAF/Stats)<br>
-[DLCs / Buy FNAF](https://larsthecat.github.io/New-FNAF/Buy-Fnaf)<br>
-[DLCs / Animatronics](https://larsthecat.github.io/New-FNAF/animatronics/all)<br>
-[Info](https://larsthecat.github.io/New-FNAF/info)<br>
+[DLCs / FNAF Legacy](https://new-fnaf.github.io/New-FNAF/Legacy.html)<br>
+[DLCs / FNAF Legacy 2](https://new-fnaf.github.io/New-FNAF/Legacy-2.html)<br>
+[DLCs / New FNAF App](https://new-fnaf.github.io/New-FNAF/App)<br>
+[DLCs / New FNAF Stats](https://new-fnaf.github.io/New-FNAF/Stats)<br>
+[DLCs / Buy FNAF](https://new-fnaf.github.io/New-FNAF/Buy-Fnaf)<br>
+[DLCs / Animatronics](https://new-fnaf.github.io/New-FNAF/animatronics/all)<br>
+[Info](https://new-fnaf.github.io/New-FNAF/info)<br>
 [Page Deployments](https://github.com/larsthecat/New-FNAF/deployments)<br>
 
 <link rel="icon" type="image/png" href="https://i.ibb.co/1fXSKk1W/Five-Nights-at-Freddy-s-svg.png">
