@@ -90,6 +90,7 @@ Help Wanted 2 (2023): The sequel to Help Wanted, it also takes place in virtual 
 [DLCs / Animatronics](https://new-fnaf.github.io/New-FNAF/animatronics/all)<br>
 [Info](https://new-fnaf.github.io/New-FNAF/info)<br>
 [Page Deployments](https://github.com/larsthecat/New-FNAF/deployments)<br>
+[Launcher](https://new-fnaf.github.io/New-FNAF-Launcher)<br>
 
 <link rel="icon" type="image/png" href="https://i.ibb.co/1fXSKk1W/Five-Nights-at-Freddy-s-svg.png">
 
